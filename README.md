@@ -38,10 +38,9 @@
 
 </div>
 
-## 😽 Visitor count
-
+## 🎯 Cultivation Realms
 <div align="center">
-  
-![](https://profile-counter.glitch.me/mengps/count.svg)
+
+[![mengps's GitHub stats](https://github-immortality.vercel.app/api?username=mengps)](https://github.com/mengps)
 
 </div>
